@@ -1,7 +1,7 @@
 var timeline = require('timeline');
 
 // CONFIGURATION: Add your OpenWeatherMap API key here
-var OPENWEATHERMAP_API_KEY = '95560bf557ee0b158019951d311a9b81';
+var OPENWEATHERMAP_API_KEY = 'YOUR_API_KEY_HERE';
 
 // Number of days to create pins for
 var DAYS_TO_CREATE = 3;
