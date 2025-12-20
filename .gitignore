@@ -20,3 +20,10 @@ __pycache__/
 
 # Pebble
 .lock-waf*
+
+# Dev tools / examples
+pebblekit-js-weather/
+timeline-push-pin/
+generate_screenshot.py
+screenshot-mockup.html
+WHY-IT-DOESNT-WORK.md
