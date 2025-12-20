@@ -1,0 +1,29 @@
+{
+  "name": "pebble-sun-timeline",
+  "author": "PebbleDev",
+  "version": "2.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "pebble": {
+    "messageKeys": [
+      "dummy"
+    ],
+    "sdkVersion": "3",
+    "displayName": "Sunrise & Sunset Timeline",
+    "uuid": "8f495cc7-b285-4eff-a661-912e738de7b0",
+    "targetPlatforms": [
+      "aplite",
+      "diorite"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "resources": {
+      "media": []
+    },
+    "capabilities": [
+      "location"
+    ],
+    "projectType": "native"
+  }
+}

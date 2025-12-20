@@ -1,0 +1,21 @@
+{
+  "uuid": "8f495cc7-b285-4eff-a661-912e738de7b0",
+  "shortName": "SunTimeline",
+  "longName": "Sunrise & Sunset Timeline",
+  "companyName": "PebbleDev",
+  "versionCode": 11,
+  "versionLabel": "2.0",
+  "sdkVersion": "3",
+  "targetPlatforms": ["aplite", "basalt", "chalk"],
+  "watchapp": {
+    "watchface": false
+  },
+  "appKeys": {
+    "dummy": 0
+  },
+  "resources": {
+    "media": []
+  },
+  "enableMultiJS": false,
+  "capabilities": ["location"]
+}
